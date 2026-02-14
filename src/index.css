@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can keep your custom scrollbar code below this if you added it */
+/* Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* Force solid white on any child element of a user bubble */
+.user-bubble-fix * {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Ensure AI bubbles stay readable grey */
+.ai-bubble-fix * {
+  color: #e5e5e5 !important;
+  opacity: 1 !important;
+}
