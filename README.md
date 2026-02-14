@@ -1,47 +1,56 @@
-🏋️‍♂️ GymGPT
-GymGPT is a specialized, responsive AI coaching interface built with React and the Gemini Pro API. It is designed to act as "IronMind," an elite strength coach focused on progressive overload, nutrition, and injury prevention.
+# 🏋️‍♂️ GymGPT
 
-Unlike generic chatbots, GymGPT utilizes manual prompt injection to maintain a strict coaching persona, delivering concise, actionable training protocols.
+**GymGPT** is a specialized, responsive AI coaching interface built with **React** and the **Gemini Pro API**. It acts as **IronMind**, an elite strength coach focused on:
 
-🚀 Key Features
-IronMind Persona: Custom-engineered system instructions ensure the AI focuses solely on high-intensity strength training and safe execution.
+- Progressive overload  
+- Smart nutrition guidance  
+- Injury prevention  
+- Efficient, actionable training protocols  
 
-Modular React Architecture: Clean component-driven structure featuring Header, ChatMessage, ChatInput, and Footer for high maintainability.
+Unlike generic chatbots, GymGPT uses manual prompt injection to maintain a strict coaching persona, ensuring concise and performance-focused responses.
 
-Persistent Chat History: Integrated localStorage support ensures that your workout plans and coaching history persist across browser sessions without a backend database.
+---
 
-Responsive Dark Mode: Built with Tailwind CSS, providing a mobile-first interface optimized for use in the gym.
+## 🚀 Key Features
 
-API Resilience: Implemented model-fallback logic and custom state management to handle API rate limits (429 errors) and quota constraints.
+### 💪 IronMind Coaching Persona
+Custom-engineered system instructions keep the AI focused exclusively on high-intensity strength training and safe execution.
 
-🛠️ Tech Stack
-Frontend: React + Vite
+### 🧩 Modular React Architecture
+Clean, maintainable component structure:
 
-Styling: Tailwind CSS
+- `Header`
+- `ChatMessage`
+- `ChatInput`
+- `Footer`
 
-AI Engine: Google Generative AI SDK (Gemini Pro)
+### 💾 Persistent Chat History
+Built-in `localStorage` support keeps workout plans and coaching conversations available across browser sessions — no backend required.
 
-Icons: Lucide React
+### 🌙 Responsive Dark Mode
+Designed with **Tailwind CSS**, delivering a mobile-first interface optimized for gym use.
 
-📦 Installation & Setup
-Clone the repo:
+### ⚡ API Resilience
+Includes model fallback logic and custom state management to gracefully handle:
+
+- API rate limits (429 errors)  
+- Quota constraints
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React + Vite  
+- **Styling:** Tailwind CSS  
+- **AI Engine:** Google Generative AI SDK (Gemini Pro)  
+- **Icons:** Lucide React  
+
+---
+
+## 📦 Installation & Setup
+
+### 1️⃣ Clone the Repository
+
+```bash
 git clone https://github.com/dimantha1234/GymGPT.git
 cd GymGPT
-
-Install dependencies:
-npm install
-
-Configure Environment:
-Create a .env file in the root directory and add your API key:
-VITE_GEMINI_API_KEY=your_api_key_here
-
-Run Development Server:
-npm run dev
-
-📂 Project Structure
-src/
-├── components/       # UI Components (Header, ChatMessage, etc.)
-├── assets/           # Images and static assets
-├── App.jsx           # Main application logic & API handling
-├── index.css         # Global styles & Tailwind directives
-└── main.jsx          # Entry point
